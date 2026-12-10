@@ -2,8 +2,8 @@
 """Per-sample 3-REAP read summary next to Liu et al. 2017 Table S1 PASS read counts.
 
 Reads, for each sample in data/samples.tsv:
-  output/3reap/<id>/01_trim/raw_read_count.txt
-  output/3reap/<id>/05_LAP_PAS/<id>_stats.csv
+  output/3reap/01_trim/<id>/raw_read_count.txt
+  output/3reap/05_LAP_PAS/<id>_stats.csv
 and writes output/3reap/run_summary.tsv. Samples not yet run get NA.
 
 Usage: python3 scripts/summarize_3reap.py [--samples data/samples.tsv]
@@ -51,12 +51,12 @@ def main():
         if liu is not None:
             row["liu_tableS1_pass_reads"] = str(int(round(liu * 1e6)))
 
-        count_file = os.path.join(args.work, sid, "01_trim", "raw_read_count.txt")
+        count_file = os.path.join(args.work, "01_trim", sid, "raw_read_count.txt")
         if os.path.exists(count_file):
             with open(count_file) as fh:
                 row["total_reads"] = str(int(float(fh.read().strip())))
 
-        stats_file = os.path.join(args.work, sid, "05_LAP_PAS", f"{sid}_stats.csv")
+        stats_file = os.path.join(args.work, "05_LAP_PAS", f"{sid}_stats.csv")
         if os.path.exists(stats_file):
             st = read_stats(stats_file)
             mapped = int(st["mapped_reads"])      # BED rows: mapped, MAPQ >= 10
