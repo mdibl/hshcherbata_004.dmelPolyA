@@ -97,9 +97,9 @@ In the two modified modules (`trim_N-5T_fq.py`, `genome_LAPandPAS_define.R`), li
 Everything else in the module is unchanged: LAP position, strand flip, `distanceToNearest`, `distance < dist`, output files and PDFs.
 
 ## build_star_index.sh (new)
-- Downloads `dmel-all-chromosome-r6.69.fasta.gz` and `md5sum.txt` from `https://ftp.flybase.net/genomes/Drosophila_melanogaster/dmel_r6.69_FB2026_03/fasta/` into `data/ref/`, then checks the md5.
+- Downloads `dmel-all-chromosome-r6.69.fasta.gz` and `md5sum.txt` from `https://s3ftp.flybase.org/genomes/Drosophila_melanogaster/dmel_r6.69_FB2026_03/fasta/` into `data/ref/`, then checks the md5. The file goes to a `.part` name first and is renamed only on success. `FLYBASE_URL` overrides the location.
   - The release FB2026_03 comes from the GFF header.
-  - **The URL is unverified:** FlyBase was unreachable from my machine. The script exits if the download or md5 check fails.
+  - `https://ftp.flybase.net` fails the TLS handshake from `ada`; `s3ftp.flybase.org` was confirmed reachable (HTTP 200 on `md5sum.txt`).
 - Builds `data/ref/star_index_dmel_r6.69` with `STAR --runMode genomeGenerate --genomeSAindexNbases 12 --genomeChrBinNbits 16`.
   - There is **no splice annotation**: FlyBase GFF exon `Parent=` lists several transcripts, which STAR's GTF reader would misread. STAR finds junctions de novo.
   - Chromosome names are the first word of each FASTA header (`2L`, `X`, `mitochondrion_genome`, …), which match the PAS table.
