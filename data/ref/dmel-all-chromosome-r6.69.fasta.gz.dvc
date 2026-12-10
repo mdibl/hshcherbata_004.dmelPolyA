@@ -1,0 +1,5 @@
+outs:
+- md5: bfa02cd8cead5a2be98b5b416aea89b4
+  size: 42393062
+  hash: md5
+  path: dmel-all-chromosome-r6.69.fasta.gz
