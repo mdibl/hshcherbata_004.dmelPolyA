@@ -124,6 +124,7 @@ Everything else in the module is unchanged: LAP position, strand flip, `distance
 ## Commands on /compbio, in order
 ```
 cd /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA
+conda activate reap-env      # provides STAR, cutadapt, samtools, bedtools, UCSC tools, R packages
 command -v STAR cutadapt samtools bedtools genomeCoverageBed bedGraphToBigWig Rscript python3 wget
 Rscript -e 'for (p in c("tidyverse","plyranges","GenomicRanges","GenomicAlignments","patchwork")) cat(p, requireNamespace(p, quietly=TRUE), "\n")'
 
