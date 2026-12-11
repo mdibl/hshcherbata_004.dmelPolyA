@@ -1,0 +1,5 @@
+outs:
+- md5: ed68f8b850035c59af2970e840395588
+  size: 1509420359
+  hash: md5
+  path: MUT_Body_R2_R2_trimAdapt.5Ttrimmed.fastq.gz

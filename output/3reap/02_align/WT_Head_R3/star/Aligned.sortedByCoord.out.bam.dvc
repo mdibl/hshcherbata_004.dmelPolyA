@@ -1,0 +1,5 @@
+outs:
+- md5: 30968276d9e564b6ba8cddda227a70d0
+  size: 1244728922
+  hash: md5
+  path: Aligned.sortedByCoord.out.bam

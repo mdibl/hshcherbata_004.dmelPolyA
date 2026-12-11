@@ -1,0 +1,2823 @@
+=== 3-REAP pipeline ===
+    Project : /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA
+    Output  : /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap
+    Samples : /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/data/samples.tsv (WT_Body_R1 WT_Head_R1 WT_Body_R2 WT_Head_R2 WT_Head_R3 WT_Head_R4 MUT_Head_R1 MUT_Head_R2 WT_Body_R3 WT_Body_R4 MUT_Body_R1 MUT_Body_R2 )
+    PAS ref : /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/data/ref/dmel.PAS.main.tsv
+
+[Step 2] Adapter / 5' prefix trimming...
+  [trim] WT_Head_R1 (prefix 4 nt)
+  [trim] WT_Head_R2 (prefix 4 nt)
+  [trim] WT_Body_R1 (prefix 4 nt)
+  [trim] WT_Body_R2 (prefix 4 nt)
+Processing /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R1/WT_Head_R1_R2_trimAdapt.fastq.gz...
+Processing /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R2/WT_Head_R2_R2_trimAdapt.fastq.gz...
+Processing /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R2/WT_Body_R2_R2_trimAdapt.fastq.gz...
+Processing /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R1/WT_Body_R1_R2_trimAdapt.fastq.gz...
+Processed 12929856 reads from /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R2/WT_Head_R2_R2_trimAdapt.fastq.gz. Output saved to /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R2/WT_Head_R2_R2_trimAdapt.5Ttrimmed.fastq.gz.
+Processed file saved as: /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R2/WT_Head_R2_R2_trimAdapt.5Ttrimmed.fastq.gz
+  [trim] WT_Head_R3 (prefix 6 nt)
+Processed 14842409 reads from /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R2/WT_Body_R2_R2_trimAdapt.fastq.gz. Output saved to /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R2/WT_Body_R2_R2_trimAdapt.5Ttrimmed.fastq.gz.
+Processed file saved as: /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R2/WT_Body_R2_R2_trimAdapt.5Ttrimmed.fastq.gz
+  [trim] WT_Head_R4 (prefix 6 nt)
+Processing /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R3/WT_Head_R3_R2_trimAdapt.fastq.gz...
+Processed 17164960 reads from /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R1/WT_Head_R1_R2_trimAdapt.fastq.gz. Output saved to /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R1/WT_Head_R1_R2_trimAdapt.5Ttrimmed.fastq.gz.
+Processed file saved as: /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R1/WT_Head_R1_R2_trimAdapt.5Ttrimmed.fastq.gz
+Processing /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R4/WT_Head_R4_R2_trimAdapt.fastq.gz...
+  [trim] MUT_Head_R1 (prefix 6 nt)
+Processing /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Head_R1/MUT_Head_R1_R2_trimAdapt.fastq.gz...
+Processed 23835793 reads from /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R1/WT_Body_R1_R2_trimAdapt.fastq.gz. Output saved to /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R1/WT_Body_R1_R2_trimAdapt.5Ttrimmed.fastq.gz.
+Processed file saved as: /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R1/WT_Body_R1_R2_trimAdapt.5Ttrimmed.fastq.gz
+  [trim] MUT_Head_R2 (prefix 6 nt)
+Processing /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Head_R2/MUT_Head_R2_R2_trimAdapt.fastq.gz...
+Processed 34175704 reads from /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R4/WT_Head_R4_R2_trimAdapt.fastq.gz. Output saved to /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R4/WT_Head_R4_R2_trimAdapt.5Ttrimmed.fastq.gz.
+Processed file saved as: /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R4/WT_Head_R4_R2_trimAdapt.5Ttrimmed.fastq.gz
+  [trim] WT_Body_R3 (prefix 6 nt)
+Processing /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R3/WT_Body_R3_R2_trimAdapt.fastq.gz...
+Processed 41388123 reads from /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Head_R1/MUT_Head_R1_R2_trimAdapt.fastq.gz. Output saved to /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Head_R1/MUT_Head_R1_R2_trimAdapt.5Ttrimmed.fastq.gz.
+Processed file saved as: /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Head_R1/MUT_Head_R1_R2_trimAdapt.5Ttrimmed.fastq.gz
+Processed 39464184 reads from /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R3/WT_Head_R3_R2_trimAdapt.fastq.gz. Output saved to /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R3/WT_Head_R3_R2_trimAdapt.5Ttrimmed.fastq.gz.
+Processed file saved as: /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R3/WT_Head_R3_R2_trimAdapt.5Ttrimmed.fastq.gz
+  [trim] MUT_Body_R1 (prefix 6 nt)
+  [trim] WT_Body_R4 (prefix 6 nt)
+Processing /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Body_R1/MUT_Body_R1_R2_trimAdapt.fastq.gz...
+Processing /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R4/WT_Body_R4_R2_trimAdapt.fastq.gz...
+Processed 47636211 reads from /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Head_R2/MUT_Head_R2_R2_trimAdapt.fastq.gz. Output saved to /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Head_R2/MUT_Head_R2_R2_trimAdapt.5Ttrimmed.fastq.gz.
+Processed file saved as: /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Head_R2/MUT_Head_R2_R2_trimAdapt.5Ttrimmed.fastq.gz
+  [trim] MUT_Body_R2 (prefix 6 nt)
+Processing /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Body_R2/MUT_Body_R2_R2_trimAdapt.fastq.gz...
+Processed 33011597 reads from /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Body_R1/MUT_Body_R1_R2_trimAdapt.fastq.gz. Output saved to /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Body_R1/MUT_Body_R1_R2_trimAdapt.5Ttrimmed.fastq.gz.
+Processed file saved as: /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Body_R1/MUT_Body_R1_R2_trimAdapt.5Ttrimmed.fastq.gz
+Processed 44425436 reads from /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R3/WT_Body_R3_R2_trimAdapt.fastq.gz. Output saved to /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R3/WT_Body_R3_R2_trimAdapt.5Ttrimmed.fastq.gz.
+Processed file saved as: /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R3/WT_Body_R3_R2_trimAdapt.5Ttrimmed.fastq.gz
+Processed 42532920 reads from /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R4/WT_Body_R4_R2_trimAdapt.fastq.gz. Output saved to /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R4/WT_Body_R4_R2_trimAdapt.5Ttrimmed.fastq.gz.
+Processed file saved as: /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R4/WT_Body_R4_R2_trimAdapt.5Ttrimmed.fastq.gz
+Processed 39831159 reads from /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Body_R2/MUT_Body_R2_R2_trimAdapt.fastq.gz. Output saved to /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Body_R2/MUT_Body_R2_R2_trimAdapt.5Ttrimmed.fastq.gz.
+Processed file saved as: /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Body_R2/MUT_Body_R2_R2_trimAdapt.5Ttrimmed.fastq.gz
+[Step 3] STAR alignment...
+  [align] WT_Body_R1
+  [align] WT_Head_R1
+  [align] WT_Body_R2
+  [align] WT_Head_R2
+	/home/cnobrega/miniforge3/envs/reap-env/bin/STAR-avx2 --runThreadN 8 --readFilesCommand zcat --genomeDir /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/data/ref/star_index_dmel_r6.69 --readFilesIn /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R1/WT_Head_R1_R2_trimAdapt.5Ttrimmed.fastq.gz --outReadsUnmapped None --outFilterType BySJout --limitBAMsortRAM 4000000000 --outSAMattributes NH HI NM MD --outSAMtype BAM SortedByCoordinate --outFileNamePrefix /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/02_align/WT_Head_R1/star/ --outFilterMultimapNmax 1 --outFilterScoreMinOverLread 0.2 --outFilterMatchNminOverLread 0.2
+	STAR version: 2.7.11b   compiled: 2025-04-26T21:36:55+0000 :/opt/conda/conda-bld/star_1745703265435/work/source
+Dec 10 19:46:31 ..... started STAR run
+	/home/cnobrega/miniforge3/envs/reap-env/bin/STAR-avx2 --runThreadN 8 --readFilesCommand zcat --genomeDir /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/data/ref/star_index_dmel_r6.69 --readFilesIn /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R2/WT_Head_R2_R2_trimAdapt.5Ttrimmed.fastq.gz --outReadsUnmapped None --outFilterType BySJout --limitBAMsortRAM 4000000000 --outSAMattributes NH HI NM MD --outSAMtype BAM SortedByCoordinate --outFileNamePrefix /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/02_align/WT_Head_R2/star/ --outFilterMultimapNmax 1 --outFilterScoreMinOverLread 0.2 --outFilterMatchNminOverLread 0.2
+	STAR version: 2.7.11b   compiled: 2025-04-26T21:36:55+0000 :/opt/conda/conda-bld/star_1745703265435/work/source
+Dec 10 19:46:31 ..... started STAR run
+	/home/cnobrega/miniforge3/envs/reap-env/bin/STAR-avx2 --runThreadN 8 --readFilesCommand zcat --genomeDir /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/data/ref/star_index_dmel_r6.69 --readFilesIn /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R2/WT_Body_R2_R2_trimAdapt.5Ttrimmed.fastq.gz --outReadsUnmapped None --outFilterType BySJout --limitBAMsortRAM 4000000000 --outSAMattributes NH HI NM MD --outSAMtype BAM SortedByCoordinate --outFileNamePrefix /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/02_align/WT_Body_R2/star/ --outFilterMultimapNmax 1 --outFilterScoreMinOverLread 0.2 --outFilterMatchNminOverLread 0.2
+	STAR version: 2.7.11b   compiled: 2025-04-26T21:36:55+0000 :/opt/conda/conda-bld/star_1745703265435/work/source
+Dec 10 19:46:31 ..... started STAR run
+Dec 10 19:46:31 ..... loading genome
+Dec 10 19:46:31 ..... loading genome
+Dec 10 19:46:31 ..... loading genome
+	/home/cnobrega/miniforge3/envs/reap-env/bin/STAR-avx2 --runThreadN 8 --readFilesCommand zcat --genomeDir /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/data/ref/star_index_dmel_r6.69 --readFilesIn /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R1/WT_Body_R1_R2_trimAdapt.5Ttrimmed.fastq.gz --outReadsUnmapped None --outFilterType BySJout --limitBAMsortRAM 4000000000 --outSAMattributes NH HI NM MD --outSAMtype BAM SortedByCoordinate --outFileNamePrefix /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/02_align/WT_Body_R1/star/ --outFilterMultimapNmax 1 --outFilterScoreMinOverLread 0.2 --outFilterMatchNminOverLread 0.2
+	STAR version: 2.7.11b   compiled: 2025-04-26T21:36:55+0000 :/opt/conda/conda-bld/star_1745703265435/work/source
+Dec 10 19:46:31 ..... started STAR run
+Dec 10 19:46:31 ..... loading genome
+Dec 10 19:46:32 ..... started mapping
+Dec 10 19:46:32 ..... started mapping
+Dec 10 19:46:32 ..... started mapping
+Dec 10 19:46:32 ..... started mapping
+Dec 10 19:50:38 ..... finished mapping
+Dec 10 19:50:38 ..... started sorting BAM
+Dec 10 19:50:44 ..... finished successfully
+  [align] WT_Head_R3
+	/home/cnobrega/miniforge3/envs/reap-env/bin/STAR-avx2 --runThreadN 8 --readFilesCommand zcat --genomeDir /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/data/ref/star_index_dmel_r6.69 --readFilesIn /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R3/WT_Head_R3_R2_trimAdapt.5Ttrimmed.fastq.gz --outReadsUnmapped None --outFilterType BySJout --limitBAMsortRAM 4000000000 --outSAMattributes NH HI NM MD --outSAMtype BAM SortedByCoordinate --outFileNamePrefix /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/02_align/WT_Head_R3/star/ --outFilterMultimapNmax 1 --outFilterScoreMinOverLread 0.2 --outFilterMatchNminOverLread 0.2
+	STAR version: 2.7.11b   compiled: 2025-04-26T21:36:55+0000 :/opt/conda/conda-bld/star_1745703265435/work/source
+Dec 10 19:50:45 ..... started STAR run
+Dec 10 19:50:45 ..... loading genome
+Dec 10 19:50:46 ..... started mapping
+Dec 10 19:50:46 ..... finished mapping
+Dec 10 19:50:46 ..... started sorting BAM
+Dec 10 19:50:52 ..... finished successfully
+  [align] WT_Head_R4
+	/home/cnobrega/miniforge3/envs/reap-env/bin/STAR-avx2 --runThreadN 8 --readFilesCommand zcat --genomeDir /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/data/ref/star_index_dmel_r6.69 --readFilesIn /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Head_R4/WT_Head_R4_R2_trimAdapt.5Ttrimmed.fastq.gz --outReadsUnmapped None --outFilterType BySJout --limitBAMsortRAM 4000000000 --outSAMattributes NH HI NM MD --outSAMtype BAM SortedByCoordinate --outFileNamePrefix /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/02_align/WT_Head_R4/star/ --outFilterMultimapNmax 1 --outFilterScoreMinOverLread 0.2 --outFilterMatchNminOverLread 0.2
+	STAR version: 2.7.11b   compiled: 2025-04-26T21:36:55+0000 :/opt/conda/conda-bld/star_1745703265435/work/source
+Dec 10 19:50:53 ..... started STAR run
+Dec 10 19:50:53 ..... loading genome
+Dec 10 19:50:55 ..... started mapping
+Dec 10 19:51:07 ..... finished mapping
+Dec 10 19:51:07 ..... started sorting BAM
+Dec 10 19:51:13 ..... finished successfully
+  [align] MUT_Head_R1
+	/home/cnobrega/miniforge3/envs/reap-env/bin/STAR-avx2 --runThreadN 8 --readFilesCommand zcat --genomeDir /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/data/ref/star_index_dmel_r6.69 --readFilesIn /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Head_R1/MUT_Head_R1_R2_trimAdapt.5Ttrimmed.fastq.gz --outReadsUnmapped None --outFilterType BySJout --limitBAMsortRAM 4000000000 --outSAMattributes NH HI NM MD --outSAMtype BAM SortedByCoordinate --outFileNamePrefix /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/02_align/MUT_Head_R1/star/ --outFilterMultimapNmax 1 --outFilterScoreMinOverLread 0.2 --outFilterMatchNminOverLread 0.2
+	STAR version: 2.7.11b   compiled: 2025-04-26T21:36:55+0000 :/opt/conda/conda-bld/star_1745703265435/work/source
+Dec 10 19:51:15 ..... started STAR run
+Dec 10 19:51:15 ..... loading genome
+Dec 10 19:51:17 ..... started mapping
+Dec 10 19:52:54 ..... finished mapping
+Dec 10 19:52:55 ..... started sorting BAM
+Dec 10 19:53:03 ..... finished successfully
+  [align] MUT_Head_R2
+	/home/cnobrega/miniforge3/envs/reap-env/bin/STAR-avx2 --runThreadN 8 --readFilesCommand zcat --genomeDir /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/data/ref/star_index_dmel_r6.69 --readFilesIn /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Head_R2/MUT_Head_R2_R2_trimAdapt.5Ttrimmed.fastq.gz --outReadsUnmapped None --outFilterType BySJout --limitBAMsortRAM 4000000000 --outSAMattributes NH HI NM MD --outSAMtype BAM SortedByCoordinate --outFileNamePrefix /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/02_align/MUT_Head_R2/star/ --outFilterMultimapNmax 1 --outFilterScoreMinOverLread 0.2 --outFilterMatchNminOverLread 0.2
+	STAR version: 2.7.11b   compiled: 2025-04-26T21:36:55+0000 :/opt/conda/conda-bld/star_1745703265435/work/source
+Dec 10 19:53:05 ..... started STAR run
+Dec 10 19:53:05 ..... loading genome
+Dec 10 19:53:06 ..... started mapping
+Dec 10 20:04:03 ..... finished mapping
+Dec 10 20:04:04 ..... started sorting BAM
+Dec 10 20:04:18 ..... finished successfully
+  [align] WT_Body_R3
+	/home/cnobrega/miniforge3/envs/reap-env/bin/STAR-avx2 --runThreadN 8 --readFilesCommand zcat --genomeDir /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/data/ref/star_index_dmel_r6.69 --readFilesIn /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R3/WT_Body_R3_R2_trimAdapt.5Ttrimmed.fastq.gz --outReadsUnmapped None --outFilterType BySJout --limitBAMsortRAM 4000000000 --outSAMattributes NH HI NM MD --outSAMtype BAM SortedByCoordinate --outFileNamePrefix /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/02_align/WT_Body_R3/star/ --outFilterMultimapNmax 1 --outFilterScoreMinOverLread 0.2 --outFilterMatchNminOverLread 0.2
+	STAR version: 2.7.11b   compiled: 2025-04-26T21:36:55+0000 :/opt/conda/conda-bld/star_1745703265435/work/source
+Dec 10 20:04:20 ..... started STAR run
+Dec 10 20:04:20 ..... loading genome
+Dec 10 20:04:21 ..... started mapping
+Dec 10 20:05:14 ..... finished mapping
+Dec 10 20:05:15 ..... started sorting BAM
+Dec 10 20:05:30 ..... finished successfully
+  [align] WT_Body_R4
+	/home/cnobrega/miniforge3/envs/reap-env/bin/STAR-avx2 --runThreadN 8 --readFilesCommand zcat --genomeDir /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/data/ref/star_index_dmel_r6.69 --readFilesIn /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/WT_Body_R4/WT_Body_R4_R2_trimAdapt.5Ttrimmed.fastq.gz --outReadsUnmapped None --outFilterType BySJout --limitBAMsortRAM 4000000000 --outSAMattributes NH HI NM MD --outSAMtype BAM SortedByCoordinate --outFileNamePrefix /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/02_align/WT_Body_R4/star/ --outFilterMultimapNmax 1 --outFilterScoreMinOverLread 0.2 --outFilterMatchNminOverLread 0.2
+	STAR version: 2.7.11b   compiled: 2025-04-26T21:36:55+0000 :/opt/conda/conda-bld/star_1745703265435/work/source
+Dec 10 20:05:32 ..... started STAR run
+Dec 10 20:05:32 ..... loading genome
+Dec 10 20:05:33 ..... started mapping
+Dec 10 20:07:35 ..... finished mapping
+Dec 10 20:07:35 ..... started sorting BAM
+Dec 10 20:07:51 ..... finished successfully
+  [align] MUT_Body_R1
+	/home/cnobrega/miniforge3/envs/reap-env/bin/STAR-avx2 --runThreadN 8 --readFilesCommand zcat --genomeDir /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/data/ref/star_index_dmel_r6.69 --readFilesIn /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Body_R1/MUT_Body_R1_R2_trimAdapt.5Ttrimmed.fastq.gz --outReadsUnmapped None --outFilterType BySJout --limitBAMsortRAM 4000000000 --outSAMattributes NH HI NM MD --outSAMtype BAM SortedByCoordinate --outFileNamePrefix /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/02_align/MUT_Body_R1/star/ --outFilterMultimapNmax 1 --outFilterScoreMinOverLread 0.2 --outFilterMatchNminOverLread 0.2
+	STAR version: 2.7.11b   compiled: 2025-04-26T21:36:55+0000 :/opt/conda/conda-bld/star_1745703265435/work/source
+Dec 10 20:07:53 ..... started STAR run
+Dec 10 20:07:53 ..... loading genome
+Dec 10 20:07:55 ..... started mapping
+Dec 10 20:11:20 ..... finished mapping
+Dec 10 20:11:21 ..... started sorting BAM
+Dec 10 20:11:39 ..... finished successfully
+  [align] MUT_Body_R2
+	/home/cnobrega/miniforge3/envs/reap-env/bin/STAR-avx2 --runThreadN 8 --readFilesCommand zcat --genomeDir /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/data/ref/star_index_dmel_r6.69 --readFilesIn /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/01_trim/MUT_Body_R2/MUT_Body_R2_R2_trimAdapt.5Ttrimmed.fastq.gz --outReadsUnmapped None --outFilterType BySJout --limitBAMsortRAM 4000000000 --outSAMattributes NH HI NM MD --outSAMtype BAM SortedByCoordinate --outFileNamePrefix /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/02_align/MUT_Body_R2/star/ --outFilterMultimapNmax 1 --outFilterScoreMinOverLread 0.2 --outFilterMatchNminOverLread 0.2
+	STAR version: 2.7.11b   compiled: 2025-04-26T21:36:55+0000 :/opt/conda/conda-bld/star_1745703265435/work/source
+Dec 10 20:11:42 ..... started STAR run
+Dec 10 20:11:42 ..... loading genome
+Dec 10 20:11:43 ..... started mapping
+Dec 10 20:24:24 ..... finished mapping
+Dec 10 20:24:24 ..... started sorting BAM
+Dec 10 20:24:39 ..... finished successfully
+Dec 10 20:24:44 ..... finished mapping
+Dec 10 20:24:45 ..... started sorting BAM
+Dec 10 20:24:59 ..... finished successfully
+Dec 10 20:27:17 ..... finished mapping
+Dec 10 20:27:17 ..... started sorting BAM
+Dec 10 20:27:24 ..... finished mapping
+Dec 10 20:27:25 ..... finished successfully
+Dec 10 20:27:25 ..... started sorting BAM
+Dec 10 20:27:35 ..... finished successfully
+[Step 3] Compiling alignment statistics...
+[Step 4] Deduplication...
+[Step 5] BAM → BED...
+  [bed] WT_Body_R1
+  [bed] WT_Head_R1
+  [bed] WT_Body_R2
+  [bed] WT_Head_R2
+  [bed] WT_Head_R3
+  [bed] WT_Head_R4
+  [bed] MUT_Head_R1
+  [bed] MUT_Head_R2
+  [bed] WT_Body_R3
+  [bed] WT_Body_R4
+  [bed] MUT_Body_R1
+  [bed] MUT_Body_R2
+  Read counts per sample:
+   17372306 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/MUT_Body_R1.dedup_R2.sorted.bed
+   24933358 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/MUT_Body_R2.dedup_R2.sorted.bed
+   29534277 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/MUT_Head_R1.dedup_R2.sorted.bed
+   34503549 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/MUT_Head_R2.dedup_R2.sorted.bed
+   21646583 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Body_R1.dedup_R2.sorted.bed
+   11887308 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Body_R2.dedup_R2.sorted.bed
+   29733638 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Body_R3.dedup_R2.sorted.bed
+   28231949 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Body_R4.dedup_R2.sorted.bed
+   15631095 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Head_R1.dedup_R2.sorted.bed
+   10448121 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Head_R2.dedup_R2.sorted.bed
+   29155510 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Head_R3.dedup_R2.sorted.bed
+   24874331 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Head_R4.dedup_R2.sorted.bed
+  277952025 total
+[Step 6] LAP/PAS analysis (minA=2, dist=24 nt)...
+  [LAP] WT_Body_R1
+  [LAP] WT_Head_R1
+  [LAP] WT_Body_R2
+  [LAP] WT_Head_R2
+Loading required package: tidyverse
+Loading required package: tidyverse
+Loading required package: tidyverse
+Loading required package: tidyverse
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.2     ✔ tibble    3.3.0
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.2     ✔ tibble    3.3.0
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.2     ✔ tibble    3.3.0
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.2     ✔ tibble    3.3.0
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Loading required package: plyranges
+Loading required package: plyranges
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Loading required package: plyranges
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Loading required package: plyranges
+Loading required package: BiocGenerics
+Loading required package: BiocGenerics
+Loading required package: BiocGenerics
+Loading required package: BiocGenerics
+
+Attaching package: ‘BiocGenerics’
+
+
+Attaching package: ‘BiocGenerics’
+
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:lubridate’:
+
+    intersect, setdiff, union
+
+The following objects are masked from ‘package:dplyr’:
+
+    combine, intersect, setdiff, union
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:lubridate’:
+
+    intersect, setdiff, union
+
+The following objects are masked from ‘package:lubridate’:
+
+    intersect, setdiff, union
+
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:dplyr’:
+
+    combine, intersect, setdiff, union
+
+The following objects are masked from ‘package:dplyr’:
+
+    combine, intersect, setdiff, union
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:lubridate’:
+
+    intersect, setdiff, union
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+The following objects are masked from ‘package:dplyr’:
+
+    combine, intersect, setdiff, union
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+Loading required package: IRanges
+Loading required package: IRanges
+Loading required package: IRanges
+Loading required package: IRanges
+Loading required package: S4Vectors
+Loading required package: S4Vectors
+Loading required package: S4Vectors
+Loading required package: S4Vectors
+Loading required package: stats4
+Loading required package: stats4
+Loading required package: stats4
+Loading required package: stats4
+
+Attaching package: ‘S4Vectors’
+
+The following objects are masked from ‘package:lubridate’:
+
+    second, second<-
+
+The following objects are masked from ‘package:dplyr’:
+
+    first, rename
+
+The following object is masked from ‘package:tidyr’:
+
+    expand
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+
+Attaching package: ‘S4Vectors’
+
+The following objects are masked from ‘package:lubridate’:
+
+    second, second<-
+
+The following objects are masked from ‘package:dplyr’:
+
+    first, rename
+
+The following object is masked from ‘package:tidyr’:
+
+    expand
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+
+Attaching package: ‘S4Vectors’
+
+The following objects are masked from ‘package:lubridate’:
+
+    second, second<-
+
+The following objects are masked from ‘package:dplyr’:
+
+    first, rename
+
+The following object is masked from ‘package:tidyr’:
+
+    expand
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+
+Attaching package: ‘S4Vectors’
+
+The following objects are masked from ‘package:lubridate’:
+
+    second, second<-
+
+The following objects are masked from ‘package:dplyr’:
+
+    first, rename
+
+The following object is masked from ‘package:tidyr’:
+
+    expand
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+
+Attaching package: ‘IRanges’
+
+The following object is masked from ‘package:lubridate’:
+
+    %within%
+
+The following objects are masked from ‘package:dplyr’:
+
+    collapse, desc, slice
+
+The following object is masked from ‘package:purrr’:
+
+    reduce
+
+
+Attaching package: ‘IRanges’
+
+The following object is masked from ‘package:lubridate’:
+
+    %within%
+
+The following objects are masked from ‘package:dplyr’:
+
+    collapse, desc, slice
+
+The following object is masked from ‘package:purrr’:
+
+    reduce
+
+
+Attaching package: ‘IRanges’
+
+The following object is masked from ‘package:lubridate’:
+
+    %within%
+
+The following objects are masked from ‘package:dplyr’:
+
+    collapse, desc, slice
+
+The following object is masked from ‘package:purrr’:
+
+    reduce
+
+Loading required package: GenomicRanges
+Loading required package: GenomicRanges
+Loading required package: GenomicRanges
+
+Attaching package: ‘IRanges’
+
+The following object is masked from ‘package:lubridate’:
+
+    %within%
+
+The following objects are masked from ‘package:dplyr’:
+
+    collapse, desc, slice
+
+The following object is masked from ‘package:purrr’:
+
+    reduce
+
+Loading required package: GenomeInfoDb
+Loading required package: GenomeInfoDb
+Loading required package: GenomeInfoDb
+Loading required package: GenomicRanges
+Loading required package: GenomeInfoDb
+
+Attaching package: ‘plyranges’
+
+The following object is masked from ‘package:IRanges’:
+
+    slice
+
+The following objects are masked from ‘package:dplyr’:
+
+    between, n, n_distinct
+
+The following object is masked from ‘package:stats’:
+
+    filter
+
+Loading required package: GenomicAlignments
+
+Attaching package: ‘plyranges’
+
+The following object is masked from ‘package:IRanges’:
+
+    slice
+
+The following objects are masked from ‘package:dplyr’:
+
+    between, n, n_distinct
+
+The following object is masked from ‘package:stats’:
+
+    filter
+
+
+Attaching package: ‘plyranges’
+
+Loading required package: GenomicAlignments
+The following object is masked from ‘package:IRanges’:
+
+    slice
+
+The following objects are masked from ‘package:dplyr’:
+
+    between, n, n_distinct
+
+The following object is masked from ‘package:stats’:
+
+    filter
+
+Loading required package: GenomicAlignments
+
+Attaching package: ‘plyranges’
+
+The following object is masked from ‘package:IRanges’:
+
+    slice
+
+The following objects are masked from ‘package:dplyr’:
+
+    between, n, n_distinct
+
+The following object is masked from ‘package:stats’:
+
+    filter
+
+Loading required package: GenomicAlignments
+Loading required package: SummarizedExperiment
+Loading required package: MatrixGenerics
+Loading required package: SummarizedExperiment
+Loading required package: SummarizedExperiment
+Loading required package: matrixStats
+Loading required package: SummarizedExperiment
+Loading required package: MatrixGenerics
+Loading required package: MatrixGenerics
+Loading required package: matrixStats
+Loading required package: matrixStats
+Loading required package: MatrixGenerics
+
+Attaching package: ‘matrixStats’
+
+The following object is masked from ‘package:dplyr’:
+
+    count
+
+Loading required package: matrixStats
+
+Attaching package: ‘matrixStats’
+
+The following object is masked from ‘package:dplyr’:
+
+    count
+
+
+Attaching package: ‘matrixStats’
+
+The following object is masked from ‘package:dplyr’:
+
+    count
+
+
+Attaching package: ‘MatrixGenerics’
+
+
+Attaching package: ‘matrixStats’
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+The following object is masked from ‘package:dplyr’:
+
+    count
+
+Loading required package: Biobase
+
+Attaching package: ‘MatrixGenerics’
+
+
+Attaching package: ‘MatrixGenerics’
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+
+Attaching package: ‘MatrixGenerics’
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+Loading required package: Biobase
+Loading required package: Biobase
+Loading required package: Biobase
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+
+Attaching package: ‘Biobase’
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+
+Attaching package: ‘Biobase’
+
+
+Attaching package: ‘Biobase’
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+
+Attaching package: ‘Biobase’
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+Loading required package: Biostrings
+Loading required package: Biostrings
+Loading required package: Biostrings
+Loading required package: Biostrings
+Loading required package: XVector
+Loading required package: XVector
+Loading required package: XVector
+Loading required package: XVector
+
+Attaching package: ‘XVector’
+
+The following object is masked from ‘package:purrr’:
+
+    compact
+
+
+Attaching package: ‘XVector’
+
+The following object is masked from ‘package:purrr’:
+
+    compact
+
+
+Attaching package: ‘XVector’
+
+
+Attaching package: ‘XVector’
+
+The following object is masked from ‘package:purrr’:
+
+    compact
+
+The following object is masked from ‘package:purrr’:
+
+    compact
+
+
+Attaching package: ‘Biostrings’
+
+The following object is masked from ‘package:base’:
+
+    strsplit
+
+Loading required package: Rsamtools
+
+Attaching package: ‘Biostrings’
+
+The following object is masked from ‘package:base’:
+
+    strsplit
+
+
+Attaching package: ‘Biostrings’
+
+The following object is masked from ‘package:base’:
+
+    strsplit
+
+
+Attaching package: ‘Biostrings’
+
+The following object is masked from ‘package:base’:
+
+    strsplit
+
+Loading required package: Rsamtools
+Loading required package: Rsamtools
+Loading required package: Rsamtools
+
+Attaching package: ‘GenomicAlignments’
+
+The following object is masked from ‘package:dplyr’:
+
+    last
+
+Loading required package: patchwork
+
+Attaching package: ‘GenomicAlignments’
+
+The following object is masked from ‘package:dplyr’:
+
+    last
+
+
+Attaching package: ‘GenomicAlignments’
+
+
+Attaching package: ‘GenomicAlignments’
+
+The following object is masked from ‘package:dplyr’:
+
+    last
+
+The following object is masked from ‘package:dplyr’:
+
+    last
+
+Loading required package: patchwork
+Loading required package: patchwork
+Loading required package: patchwork
+[1] "sample name, WT_Head_R1"
+[1] "sample name, WT_Body_R1"
+[1] "sample name, WT_Body_R2"
+[1] "sample name, WT_Head_R2"
+Warning message:
+Expected 2 pieces. Missing pieces filled with `NA` in 10448121 rows [1, 2, 3,
+4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, ...]. 
+Warning message:
+Expected 2 pieces. Missing pieces filled with `NA` in 11887308 rows [1, 2, 3,
+4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, ...]. 
+Warning message:
+Expected 2 pieces. Missing pieces filled with `NA` in 15631095 rows [1, 2, 3,
+4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, ...]. 
+Warning message:
+Expected 2 pieces. Missing pieces filled with `NA` in 21646583 rows [1, 2, 3,
+4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, ...]. 
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+null device 
+          1 
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+null device 
+          1 
+[1] 8553
+[1] "distance mode: 0 and the freq is 1713376"
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max.      NA's 
+     0.00      0.00      0.00     64.08      2.00 252920.00      8553 
+Warning message:
+Removed 8553 rows containing non-finite outside the scale range
+(`stat_density()`). 
+Warning message:
+Removed 44153 rows containing non-finite outside the scale range
+(`stat_density()`). 
+null device 
+          1 
+[1] "done!"
+  [LAP] WT_Head_R3
+Loading required package: tidyverse
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.2     ✔ tibble    3.3.0
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Loading required package: plyranges
+Loading required package: BiocGenerics
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:lubridate’:
+
+    intersect, setdiff, union
+
+The following objects are masked from ‘package:dplyr’:
+
+    combine, intersect, setdiff, union
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+Loading required package: IRanges
+Loading required package: S4Vectors
+Loading required package: stats4
+
+Attaching package: ‘S4Vectors’
+
+The following objects are masked from ‘package:lubridate’:
+
+    second, second<-
+
+The following objects are masked from ‘package:dplyr’:
+
+    first, rename
+
+The following object is masked from ‘package:tidyr’:
+
+    expand
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+
+Attaching package: ‘IRanges’
+
+The following object is masked from ‘package:lubridate’:
+
+    %within%
+
+The following objects are masked from ‘package:dplyr’:
+
+    collapse, desc, slice
+
+The following object is masked from ‘package:purrr’:
+
+    reduce
+
+Loading required package: GenomicRanges
+Loading required package: GenomeInfoDb
+
+Attaching package: ‘plyranges’
+
+The following object is masked from ‘package:IRanges’:
+
+    slice
+
+The following objects are masked from ‘package:dplyr’:
+
+    between, n, n_distinct
+
+The following object is masked from ‘package:stats’:
+
+    filter
+
+Loading required package: GenomicAlignments
+Loading required package: SummarizedExperiment
+Loading required package: MatrixGenerics
+Loading required package: matrixStats
+
+Attaching package: ‘matrixStats’
+
+The following object is masked from ‘package:dplyr’:
+
+    count
+
+
+Attaching package: ‘MatrixGenerics’
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+Loading required package: Biobase
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+
+Attaching package: ‘Biobase’
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+Loading required package: Biostrings
+Loading required package: XVector
+
+Attaching package: ‘XVector’
+
+The following object is masked from ‘package:purrr’:
+
+    compact
+
+
+Attaching package: ‘Biostrings’
+
+The following object is masked from ‘package:base’:
+
+    strsplit
+
+Loading required package: Rsamtools
+
+Attaching package: ‘GenomicAlignments’
+
+The following object is masked from ‘package:dplyr’:
+
+    last
+
+Loading required package: patchwork
+[1] "sample name, WT_Head_R3"
+[1] "numeric"
+[1] "numeric"
+[1] 1598
+[1] "distance mode: 0 and the freq is 1343114"
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max.     NA's 
+     0.0      0.0      0.0     83.7      2.0 449513.0     1598 
+Warning message:
+Removed 1598 rows containing non-finite outside the scale range
+(`stat_density()`). 
+Warning message:
+Removed 45093 rows containing non-finite outside the scale range
+(`stat_density()`). 
+null device 
+          1 
+[1] "numeric"
+[1] "numeric"
+null device 
+          1 
+[1] "done!"
+  [LAP] WT_Head_R4
+Loading required package: tidyverse
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.2     ✔ tibble    3.3.0
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Loading required package: plyranges
+Loading required package: BiocGenerics
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:lubridate’:
+
+    intersect, setdiff, union
+
+The following objects are masked from ‘package:dplyr’:
+
+    combine, intersect, setdiff, union
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+Loading required package: IRanges
+Loading required package: S4Vectors
+Loading required package: stats4
+
+Attaching package: ‘S4Vectors’
+
+The following objects are masked from ‘package:lubridate’:
+
+    second, second<-
+
+The following objects are masked from ‘package:dplyr’:
+
+    first, rename
+
+The following object is masked from ‘package:tidyr’:
+
+    expand
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+
+Attaching package: ‘IRanges’
+
+The following object is masked from ‘package:lubridate’:
+
+    %within%
+
+The following objects are masked from ‘package:dplyr’:
+
+    collapse, desc, slice
+
+The following object is masked from ‘package:purrr’:
+
+    reduce
+
+Loading required package: GenomicRanges
+Loading required package: GenomeInfoDb
+
+Attaching package: ‘plyranges’
+
+The following object is masked from ‘package:IRanges’:
+
+    slice
+
+The following objects are masked from ‘package:dplyr’:
+
+    between, n, n_distinct
+
+The following object is masked from ‘package:stats’:
+
+    filter
+
+Loading required package: GenomicAlignments
+Loading required package: SummarizedExperiment
+Loading required package: MatrixGenerics
+Loading required package: matrixStats
+
+Attaching package: ‘matrixStats’
+
+The following object is masked from ‘package:dplyr’:
+
+    count
+
+
+Attaching package: ‘MatrixGenerics’
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+Loading required package: Biobase
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+
+Attaching package: ‘Biobase’
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+Loading required package: Biostrings
+Loading required package: XVector
+
+Attaching package: ‘XVector’
+
+The following object is masked from ‘package:purrr’:
+
+    compact
+
+
+Attaching package: ‘Biostrings’
+
+The following object is masked from ‘package:base’:
+
+    strsplit
+
+Loading required package: Rsamtools
+
+Attaching package: ‘GenomicAlignments’
+
+The following object is masked from ‘package:dplyr’:
+
+    last
+
+Loading required package: patchwork
+[1] "sample name, WT_Head_R4"
+[1] 2487
+[1] "distance mode: 0 and the freq is 4047514"
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max.      NA's 
+     0.00      0.00      0.00     30.64      1.00 298188.00      2487 
+Warning message:
+Removed 2487 rows containing non-finite outside the scale range
+(`stat_density()`). 
+Warning message:
+Removed 43166 rows containing non-finite outside the scale range
+(`stat_density()`). 
+null device 
+          1 
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+[1] "done!"
+  [LAP] MUT_Head_R1
+Loading required package: tidyverse
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.2     ✔ tibble    3.3.0
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Loading required package: plyranges
+Loading required package: BiocGenerics
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:lubridate’:
+
+    intersect, setdiff, union
+
+The following objects are masked from ‘package:dplyr’:
+
+    combine, intersect, setdiff, union
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+Loading required package: IRanges
+Loading required package: S4Vectors
+Loading required package: stats4
+
+Attaching package: ‘S4Vectors’
+
+The following objects are masked from ‘package:lubridate’:
+
+    second, second<-
+
+The following objects are masked from ‘package:dplyr’:
+
+    first, rename
+
+The following object is masked from ‘package:tidyr’:
+
+    expand
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+
+Attaching package: ‘IRanges’
+
+The following object is masked from ‘package:lubridate’:
+
+    %within%
+
+The following objects are masked from ‘package:dplyr’:
+
+    collapse, desc, slice
+
+The following object is masked from ‘package:purrr’:
+
+    reduce
+
+Loading required package: GenomicRanges
+Loading required package: GenomeInfoDb
+
+Attaching package: ‘plyranges’
+
+The following object is masked from ‘package:IRanges’:
+
+    slice
+
+The following objects are masked from ‘package:dplyr’:
+
+    between, n, n_distinct
+
+The following object is masked from ‘package:stats’:
+
+    filter
+
+Loading required package: GenomicAlignments
+Loading required package: SummarizedExperiment
+Loading required package: MatrixGenerics
+Loading required package: matrixStats
+
+Attaching package: ‘matrixStats’
+
+The following object is masked from ‘package:dplyr’:
+
+    count
+
+
+Attaching package: ‘MatrixGenerics’
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+Loading required package: Biobase
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+
+Attaching package: ‘Biobase’
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+Loading required package: Biostrings
+Loading required package: XVector
+
+Attaching package: ‘XVector’
+
+The following object is masked from ‘package:purrr’:
+
+    compact
+
+
+Attaching package: ‘Biostrings’
+
+The following object is masked from ‘package:base’:
+
+    strsplit
+
+Loading required package: Rsamtools
+
+Attaching package: ‘GenomicAlignments’
+
+The following object is masked from ‘package:dplyr’:
+
+    last
+
+Loading required package: patchwork
+[1] "sample name, MUT_Head_R1"
+null device 
+          1 
+Warning message:
+Expected 2 pieces. Missing pieces filled with `NA` in 29155510 rows [1, 2, 3,
+4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, ...]. 
+Warning message:
+Expected 2 pieces. Missing pieces filled with `NA` in 24874331 rows [1, 2, 3,
+4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, ...]. 
+[1] 2241
+[1] "distance mode: 0 and the freq is 5724015"
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max.      NA's 
+     0.00      0.00      0.00     43.83      2.00 237163.00      2241 
+Warning message:
+Removed 2241 rows containing non-finite outside the scale range
+(`stat_density()`). 
+Warning message:
+Removed 94667 rows containing non-finite outside the scale range
+(`stat_density()`). 
+null device 
+          1 
+[1] "done!"
+  [LAP] MUT_Head_R2
+Loading required package: tidyverse
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.2     ✔ tibble    3.3.0
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Loading required package: plyranges
+Loading required package: BiocGenerics
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:lubridate’:
+
+    intersect, setdiff, union
+
+The following objects are masked from ‘package:dplyr’:
+
+    combine, intersect, setdiff, union
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+Loading required package: IRanges
+Loading required package: S4Vectors
+Loading required package: stats4
+
+Attaching package: ‘S4Vectors’
+
+The following objects are masked from ‘package:lubridate’:
+
+    second, second<-
+
+The following objects are masked from ‘package:dplyr’:
+
+    first, rename
+
+The following object is masked from ‘package:tidyr’:
+
+    expand
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+
+Attaching package: ‘IRanges’
+
+The following object is masked from ‘package:lubridate’:
+
+    %within%
+
+The following objects are masked from ‘package:dplyr’:
+
+    collapse, desc, slice
+
+The following object is masked from ‘package:purrr’:
+
+    reduce
+
+Loading required package: GenomicRanges
+Loading required package: GenomeInfoDb
+
+Attaching package: ‘plyranges’
+
+The following object is masked from ‘package:IRanges’:
+
+    slice
+
+The following objects are masked from ‘package:dplyr’:
+
+    between, n, n_distinct
+
+The following object is masked from ‘package:stats’:
+
+    filter
+
+Loading required package: GenomicAlignments
+Loading required package: SummarizedExperiment
+Loading required package: MatrixGenerics
+Loading required package: matrixStats
+
+Attaching package: ‘matrixStats’
+
+The following object is masked from ‘package:dplyr’:
+
+    count
+
+
+Attaching package: ‘MatrixGenerics’
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+Loading required package: Biobase
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+
+Attaching package: ‘Biobase’
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+Loading required package: Biostrings
+Loading required package: XVector
+
+Attaching package: ‘XVector’
+
+The following object is masked from ‘package:purrr’:
+
+    compact
+
+
+Attaching package: ‘Biostrings’
+
+The following object is masked from ‘package:base’:
+
+    strsplit
+
+Loading required package: Rsamtools
+
+Attaching package: ‘GenomicAlignments’
+
+The following object is masked from ‘package:dplyr’:
+
+    last
+
+Loading required package: patchwork
+[1] "sample name, MUT_Head_R2"
+Warning message:
+Expected 2 pieces. Missing pieces filled with `NA` in 29534277 rows [1, 2, 3,
+4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, ...]. 
+Warning message:
+Expected 2 pieces. Missing pieces filled with `NA` in 34503549 rows [1, 2, 3,
+4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, ...]. 
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+null device 
+          1 
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+null device 
+          1 
+[1] 3025
+[1] "distance mode: 0 and the freq is 4798649"
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max.     NA's 
+     0.0      0.0      0.0     83.4      2.0 449521.0     3025 
+Warning message:
+Removed 3025 rows containing non-finite outside the scale range
+(`stat_density()`). 
+Warning message:
+Removed 127320 rows containing non-finite outside the scale range
+(`stat_density()`). 
+null device 
+          1 
+[1] "done!"
+  [LAP] WT_Body_R3
+Loading required package: tidyverse
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.2     ✔ tibble    3.3.0
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Loading required package: plyranges
+Loading required package: BiocGenerics
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:lubridate’:
+
+    intersect, setdiff, union
+
+The following objects are masked from ‘package:dplyr’:
+
+    combine, intersect, setdiff, union
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+Loading required package: IRanges
+Loading required package: S4Vectors
+Loading required package: stats4
+
+Attaching package: ‘S4Vectors’
+
+The following objects are masked from ‘package:lubridate’:
+
+    second, second<-
+
+The following objects are masked from ‘package:dplyr’:
+
+    first, rename
+
+The following object is masked from ‘package:tidyr’:
+
+    expand
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+
+Attaching package: ‘IRanges’
+
+The following object is masked from ‘package:lubridate’:
+
+    %within%
+
+The following objects are masked from ‘package:dplyr’:
+
+    collapse, desc, slice
+
+The following object is masked from ‘package:purrr’:
+
+    reduce
+
+Loading required package: GenomicRanges
+Loading required package: GenomeInfoDb
+
+Attaching package: ‘plyranges’
+
+The following object is masked from ‘package:IRanges’:
+
+    slice
+
+The following objects are masked from ‘package:dplyr’:
+
+    between, n, n_distinct
+
+The following object is masked from ‘package:stats’:
+
+    filter
+
+Loading required package: GenomicAlignments
+Loading required package: SummarizedExperiment
+Loading required package: MatrixGenerics
+Loading required package: matrixStats
+
+Attaching package: ‘matrixStats’
+
+The following object is masked from ‘package:dplyr’:
+
+    count
+
+
+Attaching package: ‘MatrixGenerics’
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+Loading required package: Biobase
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+
+Attaching package: ‘Biobase’
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+Loading required package: Biostrings
+Loading required package: XVector
+
+Attaching package: ‘XVector’
+
+The following object is masked from ‘package:purrr’:
+
+    compact
+
+
+Attaching package: ‘Biostrings’
+
+The following object is masked from ‘package:base’:
+
+    strsplit
+
+Loading required package: Rsamtools
+
+Attaching package: ‘GenomicAlignments’
+
+The following object is masked from ‘package:dplyr’:
+
+    last
+
+Loading required package: patchwork
+[1] "sample name, WT_Body_R3"
+[1] "numeric"
+[1] "numeric"
+[1] 3400
+[1] "distance mode: 0 and the freq is 5891897"
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+      0       0       0      77       2  448216    3400 
+[1] "numeric"
+[1] "numeric"
+Warning message:
+Removed 3400 rows containing non-finite outside the scale range
+(`stat_density()`). 
+Warning message:
+Removed 145879 rows containing non-finite outside the scale range
+(`stat_density()`). 
+null device 
+          1 
+null device 
+          1 
+[1] "done!"
+  [LAP] WT_Body_R4
+Loading required package: tidyverse
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.2     ✔ tibble    3.3.0
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Loading required package: plyranges
+Loading required package: BiocGenerics
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:lubridate’:
+
+    intersect, setdiff, union
+
+The following objects are masked from ‘package:dplyr’:
+
+    combine, intersect, setdiff, union
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+Loading required package: IRanges
+Loading required package: S4Vectors
+Loading required package: stats4
+
+Attaching package: ‘S4Vectors’
+
+The following objects are masked from ‘package:lubridate’:
+
+    second, second<-
+
+The following objects are masked from ‘package:dplyr’:
+
+    first, rename
+
+The following object is masked from ‘package:tidyr’:
+
+    expand
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+
+Attaching package: ‘IRanges’
+
+The following object is masked from ‘package:lubridate’:
+
+    %within%
+
+The following objects are masked from ‘package:dplyr’:
+
+    collapse, desc, slice
+
+The following object is masked from ‘package:purrr’:
+
+    reduce
+
+Loading required package: GenomicRanges
+Loading required package: GenomeInfoDb
+
+Attaching package: ‘plyranges’
+
+The following object is masked from ‘package:IRanges’:
+
+    slice
+
+The following objects are masked from ‘package:dplyr’:
+
+    between, n, n_distinct
+
+The following object is masked from ‘package:stats’:
+
+    filter
+
+Loading required package: GenomicAlignments
+Loading required package: SummarizedExperiment
+Loading required package: MatrixGenerics
+Loading required package: matrixStats
+
+Attaching package: ‘matrixStats’
+
+The following object is masked from ‘package:dplyr’:
+
+    count
+
+
+Attaching package: ‘MatrixGenerics’
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+Loading required package: Biobase
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+
+Attaching package: ‘Biobase’
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+Loading required package: Biostrings
+Loading required package: XVector
+
+Attaching package: ‘XVector’
+
+The following object is masked from ‘package:purrr’:
+
+    compact
+
+
+Attaching package: ‘Biostrings’
+
+The following object is masked from ‘package:base’:
+
+    strsplit
+
+Loading required package: Rsamtools
+
+Attaching package: ‘GenomicAlignments’
+
+The following object is masked from ‘package:dplyr’:
+
+    last
+
+Loading required package: patchwork
+[1] "sample name, WT_Body_R4"
+Warning message:
+Expected 2 pieces. Missing pieces filled with `NA` in 29733638 rows [1, 2, 3,
+4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, ...]. 
+[1] 2899
+[1] "distance mode: 0 and the freq is 5811865"
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max.     NA's 
+     0.0      0.0      0.0     95.2      2.0 454874.0     2899 
+Warning message:
+Removed 2899 rows containing non-finite outside the scale range
+(`stat_density()`). 
+Warning message:
+Removed 159816 rows containing non-finite outside the scale range
+(`stat_density()`). 
+null device 
+          1 
+[1] "done!"
+  [LAP] MUT_Body_R1
+Loading required package: tidyverse
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.2     ✔ tibble    3.3.0
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Loading required package: plyranges
+Loading required package: BiocGenerics
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:lubridate’:
+
+    intersect, setdiff, union
+
+The following objects are masked from ‘package:dplyr’:
+
+    combine, intersect, setdiff, union
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+Loading required package: IRanges
+Loading required package: S4Vectors
+Loading required package: stats4
+
+Attaching package: ‘S4Vectors’
+
+The following objects are masked from ‘package:lubridate’:
+
+    second, second<-
+
+The following objects are masked from ‘package:dplyr’:
+
+    first, rename
+
+The following object is masked from ‘package:tidyr’:
+
+    expand
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+
+Attaching package: ‘IRanges’
+
+The following object is masked from ‘package:lubridate’:
+
+    %within%
+
+The following objects are masked from ‘package:dplyr’:
+
+    collapse, desc, slice
+
+The following object is masked from ‘package:purrr’:
+
+    reduce
+
+Loading required package: GenomicRanges
+Loading required package: GenomeInfoDb
+
+Attaching package: ‘plyranges’
+
+The following object is masked from ‘package:IRanges’:
+
+    slice
+
+The following objects are masked from ‘package:dplyr’:
+
+    between, n, n_distinct
+
+The following object is masked from ‘package:stats’:
+
+    filter
+
+Loading required package: GenomicAlignments
+Loading required package: SummarizedExperiment
+Loading required package: MatrixGenerics
+Loading required package: matrixStats
+
+Attaching package: ‘matrixStats’
+
+The following object is masked from ‘package:dplyr’:
+
+    count
+
+
+Attaching package: ‘MatrixGenerics’
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+Loading required package: Biobase
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+
+Attaching package: ‘Biobase’
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+Loading required package: Biostrings
+Loading required package: XVector
+
+Attaching package: ‘XVector’
+
+The following object is masked from ‘package:purrr’:
+
+    compact
+
+
+Attaching package: ‘Biostrings’
+
+The following object is masked from ‘package:base’:
+
+    strsplit
+
+Loading required package: Rsamtools
+
+Attaching package: ‘GenomicAlignments’
+
+The following object is masked from ‘package:dplyr’:
+
+    last
+
+Loading required package: patchwork
+[1] "sample name, MUT_Body_R1"
+Warning message:
+Expected 2 pieces. Missing pieces filled with `NA` in 28231949 rows [1, 2, 3,
+4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, ...]. 
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+null device 
+          1 
+Warning message:
+Expected 2 pieces. Missing pieces filled with `NA` in 17372306 rows [1, 2, 3,
+4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, ...]. 
+[1] 3200
+[1] "distance mode: 0 and the freq is 6641324"
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max.     NA's 
+     0.0      0.0      0.0     91.5      2.0 448216.0     3200 
+Warning message:
+Removed 3200 rows containing non-finite outside the scale range
+(`stat_density()`). 
+Warning message:
+Removed 178199 rows containing non-finite outside the scale range
+(`stat_density()`). 
+null device 
+          1 
+[1] "done!"
+  [LAP] MUT_Body_R2
+Loading required package: tidyverse
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.2     ✔ tibble    3.3.0
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Loading required package: plyranges
+Loading required package: BiocGenerics
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:lubridate’:
+
+    intersect, setdiff, union
+
+The following objects are masked from ‘package:dplyr’:
+
+    combine, intersect, setdiff, union
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+Loading required package: IRanges
+Loading required package: S4Vectors
+Loading required package: stats4
+
+Attaching package: ‘S4Vectors’
+
+The following objects are masked from ‘package:lubridate’:
+
+    second, second<-
+
+The following objects are masked from ‘package:dplyr’:
+
+    first, rename
+
+The following object is masked from ‘package:tidyr’:
+
+    expand
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+
+Attaching package: ‘IRanges’
+
+The following object is masked from ‘package:lubridate’:
+
+    %within%
+
+The following objects are masked from ‘package:dplyr’:
+
+    collapse, desc, slice
+
+The following object is masked from ‘package:purrr’:
+
+    reduce
+
+Loading required package: GenomicRanges
+Loading required package: GenomeInfoDb
+
+Attaching package: ‘plyranges’
+
+The following object is masked from ‘package:IRanges’:
+
+    slice
+
+The following objects are masked from ‘package:dplyr’:
+
+    between, n, n_distinct
+
+The following object is masked from ‘package:stats’:
+
+    filter
+
+Loading required package: GenomicAlignments
+Loading required package: SummarizedExperiment
+Loading required package: MatrixGenerics
+Loading required package: matrixStats
+
+Attaching package: ‘matrixStats’
+
+The following object is masked from ‘package:dplyr’:
+
+    count
+
+
+Attaching package: ‘MatrixGenerics’
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+Loading required package: Biobase
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+
+Attaching package: ‘Biobase’
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+Loading required package: Biostrings
+Loading required package: XVector
+
+Attaching package: ‘XVector’
+
+The following object is masked from ‘package:purrr’:
+
+    compact
+
+
+Attaching package: ‘Biostrings’
+
+The following object is masked from ‘package:base’:
+
+    strsplit
+
+Loading required package: Rsamtools
+
+Attaching package: ‘GenomicAlignments’
+
+The following object is masked from ‘package:dplyr’:
+
+    last
+
+Loading required package: patchwork
+[1] "sample name, MUT_Body_R2"
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+null device 
+          1 
+null device 
+          1 
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+[1] 3778
+[1] "distance mode: 0 and the freq is 5039094"
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max.     NA's 
+     0.0      0.0      0.0    161.6      2.0 342572.0     3778 
+Warning message:
+Expected 2 pieces. Missing pieces filled with `NA` in 24933358 rows [1, 2, 3,
+4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, ...]. 
+Warning message:
+Removed 3778 rows containing non-finite outside the scale range
+(`stat_density()`). 
+null device 
+          1 
+Warning message:
+Removed 230081 rows containing non-finite outside the scale range
+(`stat_density()`). 
+null device 
+          1 
+[1] 3360
+[1] "distance mode: 0 and the freq is 6309061"
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max.     NA's 
+     0.0      0.0      0.0     92.4      2.0 427163.0     3360 
+Warning message:
+Removed 3360 rows containing non-finite outside the scale range
+(`stat_density()`). 
+Warning message:
+Removed 171154 rows containing non-finite outside the scale range
+(`stat_density()`). 
+null device 
+          1 
+[1] "done!"
+[1] "done!"
+[1] 3557
+[1] "distance mode: 0 and the freq is 6410772"
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+      0       0       0      93       2  448200    3557 
+Warning message:
+Removed 3557 rows containing non-finite outside the scale range
+(`stat_density()`). 
+Warning message:
+Removed 179309 rows containing non-finite outside the scale range
+(`stat_density()`). 
+null device 
+          1 
+[1] "done!"
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+[1] "numeric"
+null device 
+          1 
+[1] 4123
+[1] "distance mode: 0 and the freq is 6858110"
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max.     NA's 
+     0.0      0.0      0.0    101.6      2.0 448200.0     4123 
+Warning message:
+Removed 4123 rows containing non-finite outside the scale range
+(`stat_density()`). 
+Warning message:
+Removed 194905 rows containing non-finite outside the scale range
+(`stat_density()`). 
+null device 
+          1 
+[1] "done!"
+Loading required package: tidyverse
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.2     ✔ tibble    3.3.0
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+                                                                                                                   csv 
+                      "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/PAS_quant" 
+                                                                                                                   out 
+"/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/PAS_quant/cluster.all.reads.csv" 
+                                                                                                               pattern 
+                                                                                       "_cluster\\.all\\.reads\\.csv$" 
+ [1] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/PAS_quant/MUT_Body_R1_cluster.all.reads.csv"
+ [2] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/PAS_quant/MUT_Body_R2_cluster.all.reads.csv"
+ [3] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/PAS_quant/MUT_Head_R1_cluster.all.reads.csv"
+ [4] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/PAS_quant/MUT_Head_R2_cluster.all.reads.csv"
+ [5] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/PAS_quant/WT_Body_R1_cluster.all.reads.csv" 
+ [6] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/PAS_quant/WT_Body_R2_cluster.all.reads.csv" 
+ [7] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/PAS_quant/WT_Body_R3_cluster.all.reads.csv" 
+ [8] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/PAS_quant/WT_Body_R4_cluster.all.reads.csv" 
+ [9] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/PAS_quant/WT_Head_R1_cluster.all.reads.csv" 
+[10] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/PAS_quant/WT_Head_R2_cluster.all.reads.csv" 
+[11] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/PAS_quant/WT_Head_R3_cluster.all.reads.csv" 
+[12] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/PAS_quant/WT_Head_R4_cluster.all.reads.csv" 
+Loading required package: tidyverse
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.2     ✔ tibble    3.3.0
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+                                                                                                           csv 
+                        "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS" 
+                                                                                                           out 
+"/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/PAS_quant/stats_PAS.csv" 
+                                                                                                       pattern 
+                                                                                             ".*_stats\\.csv$" 
+ [1] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/MUT_Body_R1_stats.csv"
+ [2] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/MUT_Body_R2_stats.csv"
+ [3] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/MUT_Head_R1_stats.csv"
+ [4] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/MUT_Head_R2_stats.csv"
+ [5] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/WT_Body_R1_stats.csv" 
+ [6] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/WT_Body_R2_stats.csv" 
+ [7] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/WT_Body_R3_stats.csv" 
+ [8] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/WT_Body_R4_stats.csv" 
+ [9] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/WT_Head_R1_stats.csv" 
+[10] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/WT_Head_R2_stats.csv" 
+[11] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/WT_Head_R3_stats.csv" 
+[12] "/compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/05_LAP_PAS/WT_Head_R4_stats.csv" 
+[Step 7] Generating bigWig tracks...
+  [bw] PASS_bw_LAP24 / WT_Body_R1
+  [bw] PASS_bw_LAP24 / WT_Head_R1
+  [bw] PASS_bw_LAP24 / WT_Body_R2
+  [bw] PASS_bw_LAP24 / WT_Head_R2
+#Total mapped reads number = 2350681; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Body_R2.plus.bedgraph.normalized
+#Total mapped reads number = 2350681; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Body_R2.minus.bedgraph.normalized
+#Total mapped reads number = 2589410; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Head_R2.plus.bedgraph.normalized
+#Total mapped reads number = 2589410; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Head_R2.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24 / WT_Head_R3
+  [bw] PASS_bw_LAP24 / WT_Head_R4
+#Total mapped reads number = 5980504; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Head_R1.plus.bedgraph.normalized
+#Total mapped reads number = 5980504; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Head_R1.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24 / MUT_Head_R1
+#Total mapped reads number = 10146574; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Body_R1.plus.bedgraph.normalized
+#Total mapped reads number = 10146574; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Body_R1.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24 / MUT_Head_R2
+#Total mapped reads number = 7126912; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Head_R4.plus.bedgraph.normalized
+#Total mapped reads number = 7126912; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Head_R4.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24 / WT_Body_R3
+#Total mapped reads number = 8831764; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Head_R3.plus.bedgraph.normalized
+#Total mapped reads number = 8831764; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Head_R3.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24 / WT_Body_R4
+#Total mapped reads number = 8508419; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/MUT_Head_R1.plus.bedgraph.normalized
+#Total mapped reads number = 8508419; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/MUT_Head_R1.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24 / MUT_Body_R1
+#Total mapped reads number = 9756862; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/MUT_Head_R2.plus.bedgraph.normalized
+#Total mapped reads number = 9756862; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/MUT_Head_R2.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24 / MUT_Body_R2
+#Total mapped reads number = 9504823; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Body_R3.plus.bedgraph.normalized
+#Total mapped reads number = 9504823; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Body_R3.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_positon / WT_Body_R1
+#Total mapped reads number = 7401290; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/MUT_Body_R1.plus.bedgraph.normalized
+#Total mapped reads number = 7401290; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/MUT_Body_R1.minus.bedgraph.normalized
+#Total mapped reads number = 9548661; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Body_R4.plus.bedgraph.normalized
+#Total mapped reads number = 9548661; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/WT_Body_R4.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_positon / WT_Head_R1
+  [bw] PASS_bw_LAP24_positon / WT_Body_R2
+#Total mapped reads number = 2350681; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Body_R2.plus.bedgraph.normalized
+#Total mapped reads number = 2350681; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Body_R2.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_positon / WT_Head_R2
+#Total mapped reads number = 2589410; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Head_R2.plus.bedgraph.normalized
+#Total mapped reads number = 2589410; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Head_R2.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_positon / WT_Head_R3
+#Total mapped reads number = 5980504; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Head_R1.plus.bedgraph.normalized
+#Total mapped reads number = 5980504; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Head_R1.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_positon / WT_Head_R4
+#Total mapped reads number = 10235198; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/MUT_Body_R2.plus.bedgraph.normalized
+#Total mapped reads number = 10235198; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24/MUT_Body_R2.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_positon / MUT_Head_R1
+#Total mapped reads number = 10146574; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Body_R1.plus.bedgraph.normalized
+#Total mapped reads number = 10146574; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Body_R1.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_positon / MUT_Head_R2
+#Total mapped reads number = 7126912; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Head_R4.plus.bedgraph.normalized
+#Total mapped reads number = 7126912; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Head_R4.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_positon / WT_Body_R3
+#Total mapped reads number = 8831764; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Head_R3.plus.bedgraph.normalized
+#Total mapped reads number = 8831764; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Head_R3.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_positon / WT_Body_R4
+#Total mapped reads number = 8508419; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/MUT_Head_R1.plus.bedgraph.normalized
+#Total mapped reads number = 8508419; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/MUT_Head_R1.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_positon / MUT_Body_R1
+#Total mapped reads number = 9756862; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/MUT_Head_R2.plus.bedgraph.normalized
+#Total mapped reads number = 9756862; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/MUT_Head_R2.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_positon / MUT_Body_R2
+#Total mapped reads number = 9504823; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Body_R3.plus.bedgraph.normalized
+#Total mapped reads number = 9504823; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Body_R3.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_PAS / WT_Body_R1
+#Total mapped reads number = 7401290; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/MUT_Body_R1.plus.bedgraph.normalized
+#Total mapped reads number = 7401290; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/MUT_Body_R1.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_PAS / WT_Head_R1
+#Total mapped reads number = 9548661; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Body_R4.plus.bedgraph.normalized
+#Total mapped reads number = 9548661; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/WT_Body_R4.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_PAS / WT_Body_R2
+#Total mapped reads number = 2350681; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Body_R2.plus.bedgraph.normalized
+#Total mapped reads number = 2350681; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Body_R2.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_PAS / WT_Head_R2
+#Total mapped reads number = 5980504; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Head_R1.plus.bedgraph.normalized
+#Total mapped reads number = 5980504; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Head_R1.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_PAS / WT_Head_R3
+#Total mapped reads number = 2589410; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Head_R2.plus.bedgraph.normalized
+#Total mapped reads number = 2589410; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Head_R2.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_PAS / WT_Head_R4
+#Total mapped reads number = 10146574; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Body_R1.plus.bedgraph.normalized
+#Total mapped reads number = 10146574; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Body_R1.minus.bedgraph.normalized
+#Total mapped reads number = 10235198; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/MUT_Body_R2.plus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_PAS / MUT_Head_R1
+#Total mapped reads number = 10235198; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_positon/MUT_Body_R2.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_PAS / MUT_Head_R2
+#Total mapped reads number = 7126912; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Head_R4.plus.bedgraph.normalized
+#Total mapped reads number = 7126912; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Head_R4.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_PAS / WT_Body_R3
+#Total mapped reads number = 8831764; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Head_R3.plus.bedgraph.normalized
+#Total mapped reads number = 8831764; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Head_R3.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_PAS / WT_Body_R4
+#Total mapped reads number = 8508419; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/MUT_Head_R1.plus.bedgraph.normalized
+#Total mapped reads number = 8508419; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/MUT_Head_R1.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_PAS / MUT_Body_R1
+#Total mapped reads number = 9756862; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/MUT_Head_R2.plus.bedgraph.normalized
+#Total mapped reads number = 9756862; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/MUT_Head_R2.minus.bedgraph.normalized
+  [bw] PASS_bw_LAP24_PAS / MUT_Body_R2
+#Total mapped reads number = 9504823; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Body_R3.plus.bedgraph.normalized
+#Total mapped reads number = 9504823; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Body_R3.minus.bedgraph.normalized
+  [bw] mapped_read / WT_Body_R1
+#Total mapped reads number = 9548661; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Body_R4.plus.bedgraph.normalized
+#Total mapped reads number = 9548661; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/WT_Body_R4.minus.bedgraph.normalized
+  [bw] mapped_read / WT_Head_R1
+#Total mapped reads number = 7401290; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/MUT_Body_R1.plus.bedgraph.normalized
+#Total mapped reads number = 7401290; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/MUT_Body_R1.minus.bedgraph.normalized
+  [bw] mapped_read / WT_Body_R2
+#Total mapped reads number = 10235198; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/MUT_Body_R2.plus.bedgraph.normalized
+#Total mapped reads number = 10235198; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/PASS_bw_LAP24_PAS/MUT_Body_R2.minus.bedgraph.normalized
+  [bw] mapped_read / WT_Head_R2
+#Total mapped reads number = 11887308; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Body_R2.plus.bedgraph.normalized
+#Total mapped reads number = 11887308; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Body_R2.minus.bedgraph.normalized
+#Total mapped reads number = 10448121; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Head_R2.plus.bedgraph.normalized
+  [bw] mapped_read / WT_Head_R3
+#Total mapped reads number = 10448121; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Head_R2.minus.bedgraph.normalized
+#Total mapped reads number = 15631095; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Head_R1.plus.bedgraph.normalized
+#Total mapped reads number = 15631095; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Head_R1.minus.bedgraph.normalized
+  [bw] mapped_read / WT_Head_R4
+  [bw] mapped_read / MUT_Head_R1
+#Total mapped reads number = 21646583; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Body_R1.plus.bedgraph.normalized
+#Total mapped reads number = 21646583; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Body_R1.minus.bedgraph.normalized
+  [bw] mapped_read / MUT_Head_R2
+#Total mapped reads number = 24874331; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Head_R4.plus.bedgraph.normalized
+#Total mapped reads number = 29155510; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Head_R3.plus.bedgraph.normalized
+#Total mapped reads number = 24874331; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Head_R4.minus.bedgraph.normalized
+#Total mapped reads number = 29155510; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Head_R3.minus.bedgraph.normalized
+#Total mapped reads number = 29534277; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/MUT_Head_R1.plus.bedgraph.normalized
+#Total mapped reads number = 29534277; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/MUT_Head_R1.minus.bedgraph.normalized
+  [bw] mapped_read / WT_Body_R3
+  [bw] mapped_read / WT_Body_R4
+  [bw] mapped_read / MUT_Body_R1
+#Total mapped reads number = 34503549; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/MUT_Head_R2.plus.bedgraph.normalized
+#Total mapped reads number = 34503549; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/MUT_Head_R2.minus.bedgraph.normalized
+  [bw] mapped_read / MUT_Body_R2
+#Total mapped reads number = 17372306; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/MUT_Body_R1.plus.bedgraph.normalized
+#Total mapped reads number = 17372306; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/MUT_Body_R1.minus.bedgraph.normalized
+#Total mapped reads number = 28231949; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Body_R4.plus.bedgraph.normalized
+#Total mapped reads number = 29733638; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Body_R3.plus.bedgraph.normalized
+#Total mapped reads number = 28231949; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Body_R4.minus.bedgraph.normalized
+#Total mapped reads number = 29733638; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/WT_Body_R3.minus.bedgraph.normalized
+#Total mapped reads number = 24933358; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/MUT_Body_R2.plus.bedgraph.normalized
+#Total mapped reads number = 24933358; Normalized bedgraph coverage to read counts per million total read:
+#write /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/06_bigwig/mapped_read/MUT_Body_R2.minus.bedgraph.normalized
+
+=== 3-REAP pipeline complete! ===

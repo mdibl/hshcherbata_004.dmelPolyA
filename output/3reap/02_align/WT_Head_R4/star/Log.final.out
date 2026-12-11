@@ -1,0 +1,37 @@
+                                 Started job on |	Dec 10 19:50:53
+                             Started mapping on |	Dec 10 19:50:55
+                                    Finished on |	Dec 10 20:04:18
+       Mapping speed, Million of reads per hour |	153.22
+
+                          Number of input reads |	34175704
+                      Average input read length |	62
+                                    UNIQUE READS:
+                   Uniquely mapped reads number |	24874331
+                        Uniquely mapped reads % |	72.78%
+                          Average mapped length |	58.33
+                       Number of splices: Total |	213925
+            Number of splices: Annotated (sjdb) |	0
+                       Number of splices: GT/AG |	209940
+                       Number of splices: GC/AG |	1335
+                       Number of splices: AT/AC |	101
+               Number of splices: Non-canonical |	2549
+                      Mismatch rate per base, % |	1.27%
+                         Deletion rate per base |	0.04%
+                        Deletion average length |	2.57
+                        Insertion rate per base |	0.02%
+                       Insertion average length |	1.85
+                             MULTI-MAPPING READS:
+        Number of reads mapped to multiple loci |	0
+             % of reads mapped to multiple loci |	0.00%
+        Number of reads mapped to too many loci |	9225811
+             % of reads mapped to too many loci |	27.00%
+                                  UNMAPPED READS:
+  Number of reads unmapped: too many mismatches |	0
+       % of reads unmapped: too many mismatches |	0.00%
+            Number of reads unmapped: too short |	1768
+                 % of reads unmapped: too short |	0.01%
+                Number of reads unmapped: other |	73794
+                     % of reads unmapped: other |	0.22%
+                                  CHIMERIC READS:
+                       Number of chimeric reads |	0
+                            % of chimeric reads |	0.00%

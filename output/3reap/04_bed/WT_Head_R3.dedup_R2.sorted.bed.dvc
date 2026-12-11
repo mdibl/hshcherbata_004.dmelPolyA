@@ -1,0 +1,5 @@
+outs:
+- md5: 8eeb678c701ad99880c0024dac753959
+  size: 2283411188
+  hash: md5
+  path: WT_Head_R3.dedup_R2.sorted.bed

@@ -1,0 +1,5 @@
+outs:
+- md5: fafc9ca41f05c5ef677e4f1bb1114245
+  size: 560996782
+  hash: md5
+  path: WT_Head_R2_R2_trimAdapt.5Ttrimmed.fastq.gz

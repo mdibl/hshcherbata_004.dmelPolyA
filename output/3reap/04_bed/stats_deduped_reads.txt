@@ -1,0 +1,13 @@
+   17372306 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/MUT_Body_R1.dedup_R2.sorted.bed
+   24933358 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/MUT_Body_R2.dedup_R2.sorted.bed
+   29534277 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/MUT_Head_R1.dedup_R2.sorted.bed
+   34503549 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/MUT_Head_R2.dedup_R2.sorted.bed
+   21646583 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Body_R1.dedup_R2.sorted.bed
+   11887308 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Body_R2.dedup_R2.sorted.bed
+   29733638 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Body_R3.dedup_R2.sorted.bed
+   28231949 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Body_R4.dedup_R2.sorted.bed
+   15631095 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Head_R1.dedup_R2.sorted.bed
+   10448121 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Head_R2.dedup_R2.sorted.bed
+   29155510 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Head_R3.dedup_R2.sorted.bed
+   24874331 /compbio/analysis/HalynaShcherbata/hshcherbata_004.dmelPolyA/output/3reap/04_bed/WT_Head_R4.dedup_R2.sorted.bed
+  277952025 total

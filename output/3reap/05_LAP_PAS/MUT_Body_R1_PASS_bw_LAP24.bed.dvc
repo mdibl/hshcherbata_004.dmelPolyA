@@ -1,0 +1,5 @@
+outs:
+- md5: 87ccf30413f93181f1a592380168152e
+  size: 509129456
+  hash: md5
+  path: MUT_Body_R1_PASS_bw_LAP24.bed

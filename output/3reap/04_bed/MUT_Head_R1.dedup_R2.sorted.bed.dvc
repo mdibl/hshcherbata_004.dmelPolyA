@@ -1,0 +1,5 @@
+outs:
+- md5: 1b2608e6f0410441b72c1d04737c0079
+  size: 2313809395
+  hash: md5
+  path: MUT_Head_R1.dedup_R2.sorted.bed
