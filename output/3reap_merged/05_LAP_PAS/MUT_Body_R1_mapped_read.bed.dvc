@@ -1,0 +1,5 @@
+outs:
+- md5: e160aff4407ff663743bb30514e02234
+  size: 1192619157
+  hash: md5
+  path: MUT_Body_R1_mapped_read.bed

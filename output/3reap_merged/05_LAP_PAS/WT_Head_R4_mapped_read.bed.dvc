@@ -1,0 +1,5 @@
+outs:
+- md5: 6d441b787a3e9f92e09d32b54bff8a73
+  size: 1754120952
+  hash: md5
+  path: WT_Head_R4_mapped_read.bed

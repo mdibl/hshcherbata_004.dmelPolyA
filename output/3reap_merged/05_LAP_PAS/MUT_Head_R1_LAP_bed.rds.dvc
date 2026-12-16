@@ -1,0 +1,5 @@
+outs:
+- md5: 81fc964fc3549ed53dcae88822a549be
+  size: 376520664
+  hash: md5
+  path: MUT_Head_R1_LAP_bed.rds
